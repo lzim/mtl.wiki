@@ -5,5 +5,5 @@
   * [What is Modeling to Learn?](https://github.com/lzim/mtl/wiki/General:-What-is-Modeling-to-Learn%3F)
   * [Who developed Modeling to Learn?](https://github.com/lzim/mtl/wiki/General:-Who-developed-Modeling-to-Learn%3F)
   * [Who facilitates Modeling to Learn?](https://github.com/lzim/mtl/wiki/General:-Who-facilitates-Modeling-to-Learn%3F)
-*[mtl.how](https://github.com/lzim/mtl/wiki/mtl.how)
+* [mtl.how](https://github.com/lzim/mtl/wiki/mtl.how)
 
