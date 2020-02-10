@@ -1,5 +1,6 @@
 # Definitions 
 **MTL Community of Practice (CP)**: A group of people who share a common craft or profession who participate in issue discussion threads that have been promoted to the online CP to promote discussion among members of the CP.  The progression of the discussion follows the Tracker procedure outlined later in this document.  
+
 **Epicenter**: A web-based enterprise platform the provides server-side multiple-instances of common models such as those authored in Vensim.  
 
 **GitHub**: Is a unified software development platform that promotes discussion and other forms of collaboration to develop, manage and improve software products.  
