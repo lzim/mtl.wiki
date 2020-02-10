@@ -1,1 +1,0 @@
-Go to mtl.how/team to find out, where our three grants are linked in the top blurb.
