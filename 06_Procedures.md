@@ -55,18 +55,18 @@ The tracker system will be responsive to the production sprint process and is re
 1.	Purpose.  The CP Forum is a place for members of the community of practice to meet and discuss issues related to the Sim UI, their experiments or other issues germane to the MTL program.
 2.	Monitoring.  Moderator, alternate and members of Team PSD will monitor the CP Forum and interact with members as necessary. All participants in the CP Forum will follow the Guidelines of the Community of Practice Forum, described above.
 3.	Veteran Crisis Help Information.  The following information will be prominently displayed in the GitHub Online CP, “If you’re a Veteran in crisis or concerned about one, there are caring, qualified VA responders standing by to help 24 hours a day, 7 days a week. Dial 1-800-273-8255 and Press 1 to talk to someone. Send a text message to 838255 to connect with a VA responder.”
-4.	Trolling response procedure.  Any occurrence of trolling behavior in the CP Forum will be immediately reported to the Principal Investigator or designee.  The PI or designee will:  
-     a.	Review the potentially offensive content – and – if found offensive,  
-     b.	Immediately remove the content – and – depending on its severity in the judgment of the PI,  
-     c.	Send a warning email to the individual identifying the undesirable behavior and insisting on immediate corrective action with a required response in writing, - or –   
-     d.	Immediate removal of the person’s access to the CP  – and –   
-     e.	Reporting of the individual to an appropriate authority (such as HR, if a VA employee).  
-     f.	See GitHub procedure contained in these links for removal procedure.  
-          i.	https://help.github.com/en/github/managing-your-work-on-github/deleting-an-issue  
-         ii.	https://help.github.com/en/github/authenticating-to-github/removing-sensitive-data-from-a-repository
-5.	Personal Identifiable Information (PII) discovery, reporting and resolution procedure.  It is the responsibility of all members of Team PSD to immediately report any PII found in the CP Forum.  An example of PII would be a person’s name and email address, or phone number.  This can occur if someone answers a forum issue notification via email.  If PII is found our reported, the Moderator or alternate will:
-a.	Remove the PII content from the issue by editing the issue thread.
-b.	Send a reminder to the person who answered via email, reminding them not to respond via email. 
-c.	See GitHub procedure contained in these links for removal procedure. 
-i.	https://help.github.com/en/github/managing-your-work-on-github/deleting-an-issue
-ii.	https://help.github.com/en/github/authenticating-to-github/removing-sensitive-data-from-a-repository
+4. Trolling response procedure.  Any occurrence of trolling behavior in the CP Forum will be immediately reported to the Principal Investigator or designee.  The PI or designee will:  
+     *	Review the potentially offensive content – and – if found offensive,  
+     *	Immediately remove the content – and – depending on its severity in the judgment of the PI,  
+     *	Send a warning email to the individual identifying the undesirable behavior and insisting on immediate corrective action with a required response in writing, - or –   
+     *	Immediate removal of the person’s access to the CP  – and –   
+     *	Reporting of the individual to an appropriate authority (such as HR, if a VA employee).  
+     *	See GitHub procedure contained in these links for removal procedure.  
+       1. https://help.github.com/en/github/managing-your-work-on-github/deleting-an-issue  
+       2. https://help.github.com/en/github/authenticating-to-github/removing-sensitive-data-from-a-repository
+5. Personal Identifiable Information (PII) discovery, reporting and resolution procedure.  It is the responsibility of all members of Team PSD to immediately report any PII found in the CP Forum.  An example of PII would be a person’s name and email address, or phone number.  This can occur if someone answers a forum issue notification via email.  If PII is found our reported, the Moderator or alternate will:  
+    * Remove the PII content from the issue by editing the issue thread.
+    * Send a reminder to the person who answered via email, reminding them not to respond via email. 
+    * See GitHub procedure contained in these links for removal procedure.
+      1. https://help.github.com/en/github/managing-your-work-on-github/deleting-an-issue
+      2. https://help.github.com/en/github/authenticating-to-github/removing-sensitive-data-from-a-repository
