@@ -1,6 +1,6 @@
 # Responsibilities
 The entities below are responsible for proctoring and administering the PLDR process and the CP. 
-###Headquarters
+### Headquarters
 
 1. Principal Investigator (PI) – 
     * Can act as a moderator.
